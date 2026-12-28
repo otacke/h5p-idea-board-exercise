@@ -40,7 +40,7 @@ export default class taskDescription {
   buildNotesListItem(key, value) {
     const listItem = document.createElement('li');
     listItem.classList.add('h5p-idea-board-exercise-task-description-note');
-    listItem.innerHTML = this.params.dictionary.get(`l10n.${key}Note`).replace('@count', value);
+    listItem.innerText = this.params.dictionary.get(`l10n.${key}Note`).replace('@count', value);
     return listItem;
   }
 }
